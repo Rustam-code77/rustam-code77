@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Rustam 👋
 
-<!--
-**Rustam-code77/rustam-code77** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Python öyrənirəm | Oyun düzəldirəm
 
-Here are some ideas to get you started:
+Salam! Mən Rüstəməm, Bakıdanam.
+Python ilə kod yazmağı yeni öyrənirəm və ilk oyunlarımı düzəldirəm.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Öyrəndiklərim
+- Python 🐍
+- Turtle Graphics 🐢
+- GitHub
+
+### 🎮 Hazırki Layihəm
+- **İlan Oyunu** - Turtle ilə düzəltdiyim ilk oyunum
+
+### 🎯 Hədəfim
+Proqramçı olmaq və öz oyunlarımı yaratmaq!
+
+### 📫 Əlaqə
+- GitHub: [@rustam-code77](https://github.com/rustam-code77)
+
+---
+⭐ Profilimə baxdığın üçün sağ ol!
