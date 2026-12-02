@@ -2,7 +2,7 @@
 
 ### 🚀 Python öyrənirəm | Oyun düzəldirəm
 
-Salam! Mən Rüstəməm, Bakıdanam.
+Salam! Mən Rüstəməm, Masallıdanam.
 Python ilə kod yazmağı yeni öyrənirəm və ilk oyunlarımı düzəldirəm.
 
 ### 🛠️ Öyrəndiklərim
